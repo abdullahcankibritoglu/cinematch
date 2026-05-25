@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+implicit
+faiss-cpu
+nltk
+sentence-transformers
+requests
+streamlit
+plotly

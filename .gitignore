@@ -1,0 +1,10 @@
+# Büyük veri ve model dosyaları
+*.csv
+*.npy
+*.pkl
+cinematch/data/
+
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
